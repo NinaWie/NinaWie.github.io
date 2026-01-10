@@ -4,7 +4,7 @@ title: Greentastic
 description: An iOS app for finding the most sustainable transport option
 img: assets/img/projects/greentastic.jpg
 importance: 2
-category: apps
+category: research
 related_publications: false
 ---
 
