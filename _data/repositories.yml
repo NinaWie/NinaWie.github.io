@@ -5,9 +5,13 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
+  - isl-org/kernelfoundry
   - lis-epfl/apg_trajectory_tracking
   - jannisborn/covid19_ultrasound 
   - mie-lab/geospatialOT
   - mie-lab/trackintel 
   - jannisborn/PennyMe 
   - NinaWie/lion
+
+repo_descriptions:
+  jannisborn/PennyMe: Swift code for the PennyMe iOS app for collecting pressed pennies.
