@@ -28,8 +28,8 @@ On a hackathon, we developed an app for comparing transport options with respect
     Screenshots
 </div>
 
+Resources:
 
-Resources: 
-* [Code backend](https://github.com/jannisborn/greentastic_backend/tree/master).
-* [Code frontend](https://github.com/jannisborn/greentastic_frontend_ios/tree/master).
-* [App (not continued)](https://www.appbrain.com/appstore/greentastic/ios-1494062757)
+- [Code backend](https://github.com/jannisborn/greentastic_backend/tree/master).
+- [Code frontend](https://github.com/jannisborn/greentastic_frontend_ios/tree/master).
+- [App (not continued)](https://www.appbrain.com/appstore/greentastic/ios-1494062757)

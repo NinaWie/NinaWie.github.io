@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper on "Vehicle-to-grid for car sharing - A simulation study for 2030" has been published  in [Applied Energy](https://www.sciencedirect.com/science/article/pii/S0306261924011140)! 
+Our paper on "Vehicle-to-grid for car sharing - A simulation study for 2030" has been published in [Applied Energy](https://www.sciencedirect.com/science/article/pii/S0306261924011140)!

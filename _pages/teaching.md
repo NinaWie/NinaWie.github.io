@@ -78,7 +78,6 @@ nav_order: 6
   }
 </style>
 
-
 <div class="tiles-container">
 
   <div class="tile">
@@ -87,7 +86,6 @@ nav_order: 6
     <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="15886717747" data-style="standard" data-from-embed="false"></div>   
     <script src="https://strava-embeds.com/embed.js"></script>
   </div>
-
 
   <div class="tile">
     <h2>One Week Cycling in France</h2>
@@ -147,7 +145,7 @@ nav_order: 6
       I like to climb mountain passes in Switzerland, here for example a tour over the famous Gotthard pass.
     </p>
     <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="7441558065" data-style="standard"></div><script src="https://strava-embeds.com/embed.js"></script>
-  </div> 
+  </div>
 
   <div class="tile">
     <h2>Hiking in Switzerland</h2>

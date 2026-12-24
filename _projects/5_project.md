@@ -21,5 +21,5 @@ Check out the website: [alpmaniacs.de](https://alpmaniacs.de)
 </div>
 
 Resources:
-* [Code](https://github.com/NinaWie/dav_hut_finder)
 
+- [Code](https://github.com/NinaWie/dav_hut_finder)

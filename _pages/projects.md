@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Fun side projects that were started at hackathons or just from a productive form of procrastination in the evenings. 
+description: Fun side projects that were started at hackathons or just from a productive form of procrastination in the evenings.
 nav: true
 nav_order: 3
 display_categories: [apps, research]

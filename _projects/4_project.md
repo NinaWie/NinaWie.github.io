@@ -20,4 +20,5 @@ I had an idea for tackling shortcut learning with neural networks. Shortcut lear
 </div>
 
 Resources:
-* [Code](https://github.com/NinaWie/featout/tree/master)
+
+- [Code](https://github.com/NinaWie/featout/tree/master)

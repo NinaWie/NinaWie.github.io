@@ -7,7 +7,7 @@ importance: 2
 category: apps
 ---
 
-I developed an app for posting stuff available for free in your neighborhood. There are many Telegram groups for giving away things for free, but they are super messy, not searchable and you cannot see what is nearby. The FreeStuff app shows all posts on a map, and does not require setting up an account. If you see some furniture on the street, you can simply post a picture. 
+I developed an app for posting stuff available for free in your neighborhood. There are many Telegram groups for giving away things for free, but they are super messy, not searchable and you cannot see what is nearby. The FreeStuff app shows all posts on a map, and does not require setting up an account. If you see some furniture on the street, you can simply post a picture.
 
 Download it from the app store [here](https://apps.apple.com/us/app/findfreestuff/id6753122349)
 
@@ -21,5 +21,5 @@ Download it from the app store [here](https://apps.apple.com/us/app/findfreestuf
 </div>
 
 Resources:
-* [Code](https://github.com/NinaWie/freestuffapp)
 
+- [Code](https://github.com/NinaWie/freestuffapp)

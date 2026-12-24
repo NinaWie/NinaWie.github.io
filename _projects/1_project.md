@@ -8,11 +8,9 @@ category: apps
 related_publications: true
 ---
 
+I am co-developing an iOS app for collecting pressed pennies, these souvenir coins you find in many places worldwide. This project is really close to my heart, ad it was amazing to see how this small side project turned into an app with a significant user base that contributes with images, comments, updates - thanks to this amazing community for that!
 
-I am co-developing an iOS app for collecting pressed pennies, these souvenir coins you find in many places worldwide. This project is really close to my heart, ad it was amazing to see how this small side project turned into an app with a significant user base that contributes with images, comments, updates - thanks to this amazing community for that! 
-
-The app is available in the [app store](https://apps.apple.com/gb/app/pennylocator/id1635027001?platform=iphone) and all code is [open-sourced](https://github.com/jannisborn/PennyMe).
-
+The app is available in the [App Store](https://apps.apple.com/gb/app/pennylocator/id1635027001?platform=iphone).
 
 <div class="row">
     <div class="ccol-sm-3 mt-3 mt-md-0">
