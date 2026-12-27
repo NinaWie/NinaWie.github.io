@@ -90,18 +90,15 @@
   "awards": [
     {
       "date": "2025",
-      "title": "Förderpreis Geoinformatik des Runden Tisches GIS",
-      "summary": "Dissertation award, €2,500"
+      "title": "Förderpreis Geoinformatik des Runden Tisches GIS"
     },
     {
       "date": "2025",
-      "title": "ZEISS Research Award, Digital Social Impact",
-      "summary": "€5,000"
+      "title": "ZEISS Research Award, Digital Social Impact"
     },
     {
       "date": "2022",
-      "title": "Winner of Sensirion's challenge at HackZurich",
-      "summary": "Energy management tool"
+      "title": "Winner of Sensirion's challenge at HackZurich"
     },
     {
       "date": "2022",
@@ -109,18 +106,15 @@
     },
     {
       "date": "2021",
-      "title": "Third place in the NeurIPS Traffic4cast 2021 Extended Challenge",
-      "summary": "€2,000"
+      "title": "Third place in the NeurIPS Traffic4cast 2021 Extended Challenge"
     },
     {
       "date": "2020",
-      "title": "Fritz-Kutter Award for Industry Related Thesis in Computer Science",
-      "summary": "CHF 3,000"
+      "title": "Fritz-Kutter Award for Industry Related Thesis in Computer Science"
     },
     {
       "date": "2016–2020",
-      "title": "Scholarship of the Studienstiftung des Deutschen Volkes",
-      "summary": "€300 per month"
+      "title": "Scholarship of the Studienstiftung des Deutschen Volkes"
     }
   ]
 }
