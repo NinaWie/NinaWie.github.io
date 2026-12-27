@@ -2,8 +2,6 @@ github_users:
   - NinaWie
   - mie-lab
 
-repo_description_lines_max: 2
-
 github_repos:
   - isl-org/kernelfoundry
   - lis-epfl/apg_trajectory_tracking
@@ -11,3 +9,23 @@ github_repos:
   - mie-lab/geospatialOT
   - mie-lab/trackintel
   - NinaWie/lion
+
+repo_details:
+  isl-org/kernelfoundry:
+    description: GPU kernel optimization framework
+    language: Python
+  lis-epfl/apg_trajectory_tracking:
+    description: Training efficient drone controllers with Analytic Policy Gradient
+    language: Python
+  jannisborn/covid19_ultrasound:
+    description: Open source lung ultrasound data collection initiative for COVID-19
+    language: PHP
+  mie-lab/geospatialOT:
+    description: Optimal transport for evaluating geospatial predictions
+    language: Python
+  mie-lab/trackintel:
+    description: Framework for spatio-temporal analysis of movement and mobility data
+    language: Python
+  NinaWie/lion:
+    description: Linear Optimisation Networks, a package of shortest path algorithms
+    language: Python

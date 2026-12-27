@@ -501,9 +501,55 @@ footer.sticky-bottom {
 
 // Repositories
 
-@media (min-width: 768px) {
-  .repo {
-    max-width: 50%;
+.repository-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 575px) {
+  .repository-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.repo-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 165px;
+  padding: 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.4rem;
+  background-color: var(--global-card-bg-color);
+  color: var(--global-text-color);
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-text-color);
+    text-decoration: none;
+  }
+
+  p {
+    margin: 0.75rem 0;
+    color: var(--global-text-color-light);
+  }
+
+  .repo-card-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--global-theme-color);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
+  .repo-card-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: auto;
+    font-size: 0.8rem;
+    color: var(--global-text-color-light);
   }
 }
 
