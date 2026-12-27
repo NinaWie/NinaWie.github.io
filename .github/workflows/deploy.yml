@@ -67,6 +67,8 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
+      - name: Validate CV data
+        run: python3 -m json.tool assets/json/resume.json > /dev/null
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:

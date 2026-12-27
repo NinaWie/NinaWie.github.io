@@ -22,9 +22,7 @@
       "url": "https://www.intel.com/",
       "startDate": "2025-04-01",
       "summary": "Agentic GPU kernel optimization",
-      "highlights": [
-        "Leading KernelFoundry from a research project to a tool that generates production-ready kernels for real use cases.",
-      ]
+      "highlights": ["Leading KernelFoundry from a research project to a tool that generates production-ready kernels for real use cases."]
     },
     {
       "name": "Intel Labs",
